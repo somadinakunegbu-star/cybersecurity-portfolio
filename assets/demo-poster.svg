@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Cybersecurity portfolio overview</title>
+  <desc id="desc">Navy background with a teal shield and the words Explore, Explain, Protect.</desc>
+  <rect width="960" height="540" fill="#0b1f38"/>
+  <circle cx="760" cy="120" r="230" fill="#123454" opacity=".7"/>
+  <circle cx="800" cy="450" r="200" fill="#114b61" opacity=".6"/>
+  <path d="M690 138 800 96l110 42v100c0 90-54 152-110 180-56-28-110-90-110-180z" fill="#13b8a6"/>
+  <path d="M800 150v205c43-27 78-77 78-125v-67z" fill="#3ad4bd"/>
+  <text x="80" y="170" fill="#59d7c1" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="4">SOMADINA UNEGBU</text>
+  <text x="80" y="245" fill="#ffffff" font-family="Arial,sans-serif" font-size="54" font-weight="700">Cybersecurity</text>
+  <text x="80" y="310" fill="#ffffff" font-family="Arial,sans-serif" font-size="54" font-weight="700">Portfolio</text>
+  <text x="82" y="380" fill="#c2d0df" font-family="Arial,sans-serif" font-size="26">Explore · Explain · Protect</text>
+  <rect x="82" y="430" width="310" height="5" rx="3" fill="#13b8a6"/>
+</svg>
